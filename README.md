@@ -23,7 +23,7 @@ The simulated enterprise network consists of:
 
 - 3 routers
 - 4 switches
-- 7 end-user devices
+- 6 end-user devices
 - 2 servers
 - IPv4 and IPv6 network segments
 
@@ -133,6 +133,44 @@ Course: Networking Devices and Initial Configuration
 Activity 12.3.1 — Use ICMP to Test and Correct Network Connectivity.
 
 This project documents the completion of a guided educational laboratory.
+
+
+## Technical Evidence
+
+### 01 — Network Topology
+
+![Network Topology](screenshots/01-network-topology.png)
+
+### 02 — Incorrect IPv4 Default Gateway
+
+![IPv4 Gateway Issue](screenshots/02-ipv4-gateway-issue.png)
+
+### 03 — IPv4 Connectivity Restored
+
+![IPv4 Connectivity Restored](screenshots/03-ipv4-connectivity-restored.png)
+
+### 04 — Missing Server IPv4 Configuration
+
+![Server IPv4 Issue](screenshots/04-server-ipv4-issue.png)
+
+### 05 — IPv6 Connectivity Failure
+
+![IPv6 Connectivity Failure](screenshots/05-ipv6-connectivity-failure.png)
+
+### 06 — Incorrect Router IPv6 Prefix
+
+![IPv6 Router Issue](screenshots/06-ipv6-router-issue.png)
+
+### 07 — IPv6 Connectivity Restored
+
+![IPv6 Connectivity Restored](screenshots/07-ipv6-connectivity-restored.png)
+
+### 08 — Successful Lab Completion
+
+![Lab Completion](screenshots/08-lab-completion.png)
+
+---
+
 
 ## Project Status
 
